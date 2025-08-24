@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    padding-top: 76px;
+}
+.list{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+.Item{
+    color: #000000;
+    font-size: 32px;
+    font-weight: 700;
+}
+.hero{
+    padding-top: 128px;
+}
+.title{
+color: rgba(0, 0, 0, 1  );
+font-size: 64px;
+font-weight: 700;
+text-align: center;
+}
+.ota{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    margin: 128px;
+}
+.ota1{
+        background: rgba(255, 0, 0, 1);
+width: 558px;
+height: 452px;
+}
+.bola{
+    color: rgba(255, 255, 255, 1);
+font-size: 64px;
+font-weight: 700;
+text-align: center;
+padding: 187px 242px 188px 191px;
+}
+.ota2{
+    background: rgba(255, 0, 0, 1);    
+width: 558px;
+height: 452px;
+}
+.bola2{
+    color: rgba(255, 255, 255, 1);
+font-size: 64px;
+font-weight: 700;
+text-align: center;
+padding: 187px 217px 188px 176px;
+}
+.footer{
+    margin-bottom: 107px;
+}
+.ul{
+     display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+.li{
+  color: rgba(0, 0, 0, 1);
+font-size: 32px;
+font-weight: 700;
+text-align: center;  
+}
